@@ -11,8 +11,8 @@
 ## 🟡 À faire
 - [ ] Ajouter la section présentation et les images d'ambiance
 - [ ] Mettre la personne qui exerce titulaire du domaine (OVH)
-- [ ] Mentions légales : ajouter assurance professionnelle et médiateur de la consommation (obligatoires avant ouverture)
-- [ ] Déclarer le site et `sitemap.xml` dans Google Search Console
+- [ ] Mentions légales : ajouter assurance professionnelle et médiateur de la consommation (prioritaire)
+- [ ] Search Console : ajouter le compte de l'activité comme propriétaire ; contrôler l'indexation de l'accueil début janvier 2027
 - [ ] Fiche Google : vérifier le lien vers le site, la catégorie, les horaires, et ajouter les photos
 
 ## 💡 Idées
