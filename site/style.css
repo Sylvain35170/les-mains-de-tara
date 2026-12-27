@@ -50,3 +50,7 @@ footer { background:var(--brume); font-size:.92rem; padding:2rem max(1.25rem,cal
   .mobile a { color:#fff; text-align:center; text-decoration:none; font-weight:600; padding:.95rem; } .mobile a+a { border-left:1px solid #c58366; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+.page-texte { padding-bottom:0; }
+.texte { max-width:44rem; margin:auto; padding:clamp(2rem,6vw,4rem) 1.25rem; }
+.texte h1 { font:500 clamp(2rem,5vw,2.75rem)/1.2 var(--titre); color:var(--nuit); margin:0; }
+.texte h2 { font-size:1.45rem; margin:2.25rem 0 .5rem; } .texte p { margin:0 0 .75rem; overflow-wrap:break-word; }

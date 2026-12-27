@@ -11,7 +11,7 @@
 ## 🟡 À faire
 - [ ] Ajouter la section présentation et les images d'ambiance
 - [ ] Mettre la personne qui exerce titulaire du domaine (OVH)
-- [ ] Mentions légales et confidentialité
+- [ ] Mentions légales : ajouter assurance professionnelle et médiateur de la consommation (obligatoires avant ouverture)
 - [ ] Retirer le noindex à la mise en ligne
 
 ## 💡 Idées
