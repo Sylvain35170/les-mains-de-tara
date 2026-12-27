@@ -1,10 +1,10 @@
 # BACKLOG — Les Mains de Tara
 
 ## 🔴 En cours
-- [ ] Recevoir les éléments : textes, massages, tarifs, photos, réseaux, mentions légales
+- [ ] Recevoir les éléments : textes, massages, tarifs, photos, mentions légales (Instagram reçu : @lesmainsdetara)
 
 ## 🟠 Prioritaire
-- [ ] Brancher le nom de domaine (extension à confirmer, DNS, HTTPS)
+- [ ] Brancher le nom de domaine (les-mains-de-tara.fr : attendre l'activation au registre, puis DNS et HTTPS)
 - [ ] Trancher l'hébergement définitif : conditions GitHub Pages et activité commerciale
 - [ ] Choisir l'outil de réservation
 
