@@ -8,4 +8,4 @@ Site vitrine d'une activité de massage bien-être (projet personnel, hors Orang
 - **Dépôt public** : aucune donnée personnelle ni document de travail versionné. Les éléments bruts vont dans `input/` (gitignoré).
 - **Vocabulaire** : bien-être et détente, aucune promesse thérapeutique.
 - **Référence fonctionnelle** : https://saime-ton-bien-etre.fr (structure seulement ; textes et visuels propres au projet).
-- **noindex** dans `site/index.html` : à retirer à la mise en ligne définitive.
+- **Indexation** : accueil ouvert à Google depuis le 2026-12-27 ; `mentions-legales.html` reste volontairement en noindex.

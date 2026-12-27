@@ -12,7 +12,7 @@
 - [ ] Ajouter la section présentation et les images d'ambiance
 - [ ] Mettre la personne qui exerce titulaire du domaine (OVH)
 - [ ] Mentions légales : ajouter assurance professionnelle et médiateur de la consommation (obligatoires avant ouverture)
-- [ ] Jour J : retirer le noindex de `site/index.html`, puis déclarer le site et `sitemap.xml` dans Google Search Console
+- [ ] Déclarer le site et `sitemap.xml` dans Google Search Console
 - [ ] Fiche Google : vérifier le lien vers le site, la catégorie, les horaires, et ajouter les photos
 
 ## 💡 Idées
