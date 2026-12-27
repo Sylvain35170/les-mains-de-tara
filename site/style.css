@@ -1,0 +1,3 @@
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f7f3ee; color: #3b332c; font: 1.125rem/1.6 Georgia, serif; text-align: center; }
+main { padding: 2rem; }
+h1 { font-weight: 400; font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.15; margin: 0 0 1rem; }
