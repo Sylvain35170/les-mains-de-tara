@@ -5,7 +5,7 @@
 - [ ] Faire valider par la personne qui exerce : descriptions des massages, fin de l'offre -50 % (10 clients)
 
 ## 🟠 Prioritaire
-- [ ] Trancher l'hébergement définitif : conditions GitHub Pages et activité commerciale
+- [ ] Revoir l'hébergement seulement si paiement ou vente en ligne (décision : on reste sur GitHub Pages, site vitrine sans transaction)
 - [ ] Choisir l'outil de réservation
 
 ## 🟡 À faire
