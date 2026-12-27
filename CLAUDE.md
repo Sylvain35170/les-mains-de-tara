@@ -9,3 +9,4 @@ Site vitrine d'une activité de massage bien-être (projet personnel, hors Orang
 - **Vocabulaire** : bien-être et détente, aucune promesse thérapeutique.
 - **Référence fonctionnelle** : https://saime-ton-bien-etre.fr (structure seulement ; textes et visuels propres au projet).
 - **Indexation** : accueil ouvert à Google depuis le 2026-12-27 ; `mentions-legales.html` reste volontairement en noindex.
+- **Search Console** : propriété `https://les-mains-de-tara.fr/`, validée par `site/googlece0bfba273bce1d4.html` : ne jamais supprimer ce fichier.
