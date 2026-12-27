@@ -12,7 +12,8 @@
 - [ ] Ajouter la section présentation et les images d'ambiance
 - [ ] Mettre la personne qui exerce titulaire du domaine (OVH)
 - [ ] Mentions légales : ajouter assurance professionnelle et médiateur de la consommation (obligatoires avant ouverture)
-- [ ] Retirer le noindex à la mise en ligne
+- [ ] Jour J : retirer le noindex de `site/index.html`, puis déclarer le site et `sitemap.xml` dans Google Search Console
+- [ ] Fiche Google : vérifier le lien vers le site, la catégorie, les horaires, et ajouter les photos
 
 ## 💡 Idées
 - Carte cadeau, avis, offre entreprises
