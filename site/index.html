@@ -5,15 +5,112 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- À retirer à la mise en ligne définitive -->
 <meta name="robots" content="noindex, nofollow">
-<title>Les Mains de Tara — bientôt en ligne</title>
+<title>Les Mains de Tara — Massages bien-être à Polastron (31)</title>
+<meta name="description" content="Massages bien-être et énergétiques à Polastron, en Haute-Garonne. Corps entier ou ciblés : tête, visage, dos, pieds. Sur rendez-vous.">
+<link rel="icon" href="images/icone.png">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-<main>
-  <h1>Les Mains de Tara</h1>
-  <p>Massages bien-être</p>
-  <p>Le site arrive bientôt.</p>
-  <p><a href="https://www.instagram.com/lesmainsdetara/">Suivre @lesmainsdetara sur Instagram</a></p>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="#accueil">Les Mains de Tara</a>
+  <nav aria-label="Navigation principale">
+    <a href="#massages">Massages</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="bouton" href="#rendez-vous">Prendre rendez-vous</a>
+</header>
+
+<main id="contenu">
+  <section class="accueil" id="accueil">
+    <div>
+      <h1><img src="images/nom.webp" width="1050" height="324" alt="Les Mains de Tara, massages bien-être et énergétiques"></h1>
+      <p class="accroche">Prenez un moment pour vous.</p>
+      <p>Une parenthèse de bien-être à Polastron, dans un cadre calme et chaleureux. Chaque massage s’adapte à vos envies et à vos besoins, dans le plus grand respect de votre intimité.</p>
+      <p class="actions"><a class="bouton" href="#rendez-vous">Prendre rendez-vous</a> <a href="#massages">Trouver mon massage</a></p>
+    </div>
+    <img class="logo" src="images/logo.webp" width="720" height="692" alt="">
+  </section>
+
+  <section class="offres" id="offres" aria-label="Offres du moment">
+    <div data-fin="2027-01-31"><p class="remise">−50 %</p><p><strong>Offre de lancement</strong><br>Pour les 10 premiers clients, jusqu’au 31 janvier 2027.</p></div>
+    <div data-fin="2027-03-31"><p class="remise">−30 %</p><p><strong>Offre anniversaire</strong><br>Sur présentation d’un justificatif, jusqu’au 31 mars 2027.</p></div>
+    <p class="condition">Offres non cumulables. Une seule offre par client.</p>
+  </section>
+
+  <section id="massages">
+    <h2>De quoi avez-vous envie ?</h2>
+    <div class="choix" role="group" aria-label="Filtrer les massages selon votre envie" hidden>
+      <button type="button" data-envie="" aria-pressed="true">Tout voir</button>
+      <button type="button" data-envie="bercer" aria-pressed="false">Me laisser bercer</button>
+      <button type="button" data-envie="appuye" aria-pressed="false">Un toucher appuyé</button>
+      <button type="button" data-envie="dos" aria-pressed="false">Mon dos</button>
+      <button type="button" data-envie="tete" aria-pressed="false">Tête et visage</button>
+      <button type="button" data-envie="pieds" aria-pressed="false">Mes pieds</button>
+    </div>
+    <p class="resultat" role="status"></p>
+    <div class="famille">
+      <div class="entete"><h3>Corps entier</h3><p>1 h, 70 €</p></div>
+      <ul>
+        <li data-envies="bercer"><h4>Lomi-Lomi</h4><p class="origine">Hawaï</p><p>De longs mouvements fluides, souvent réalisés avec les avant-bras, qui parcourent le corps comme une vague.</p></li>
+        <li data-envies="bercer"><h4>Californien</h4><p class="origine">États-Unis</p><p>Des effleurages lents et enveloppants, à l’huile. Le plus doux pour une première séance.</p></li>
+        <li data-envies="bercer"><h4>Abhyanga</h4><p class="origine">Inde</p><p>Un massage à l’huile tiède issu de la tradition ayurvédique, au rythme régulier et apaisant.</p></li>
+        <li data-envies="bercer appuye"><h4>Balinais</h4><p class="origine">Indonésie</p><p>Une alternance de lissages, de pressions et d’étirements légers, entre douceur et tonicité.</p></li>
+        <li data-envies="appuye"><h4>Thaïlandais</h4><p class="origine">Thaïlande</p><p>Des pressions rythmées et des étirements, pour délier le corps et retrouver de l’aisance.</p></li>
+        <li data-envies="appuye dos"><h4>Deep Tissue</h4><p class="origine">États-Unis</p><p>Un toucher lent, profond et appuyé, pour celles et ceux qui aiment les massages toniques.</p></li>
+      </ul>
+    </div>
+    <div class="famille">
+      <div class="entete"><h3>Ciblés</h3><p>30 min, 40 €</p></div>
+      <ul>
+        <li data-envies="tete"><h4>Shirotchampi</h4><p class="origine">Tête, nuque et épaules · Inde</p><p>Des pressions et des frictions du cuir chevelu pour laisser l’esprit se poser.</p></li>
+        <li data-envies="tete"><h4>Kobido</h4><p class="origine">Visage · Japon</p><p>Un enchaînement de lissages et de tapotements précis, pour détendre les traits.</p></li>
+        <li data-envies="dos appuye"><h4>Tuina dos</h4><p class="origine">Dos · Chine</p><p>Pressions et pétrissages le long du dos, inspirés de la tradition chinoise.</p></li>
+        <li data-envies="pieds"><h4>Foot Thaï</h4><p class="origine">Pieds et jambes · Thaïlande</p><p>Lissages et points de pression sous les pieds, parfait après une longue journée debout.</p></li>
+      </ul>
+    </div>
+    <p class="note">Vous hésitez ? Dites-moi simplement comment vous vous sentez, nous choisirons ensemble.</p>
+  </section>
+
+  <section class="tarifs" id="tarifs">
+    <h2>Tarifs</h2>
+    <dl>
+      <div><dt>30 minutes</dt><dd>40 €</dd></div>
+      <div><dt>1 heure</dt><dd>70 €</dd></div>
+      <div><dt>1 heure 30</dt><dd>110 €</dd></div>
+    </dl>
+    <p>Envie d’offrir un massage, ou une autre demande ? <a href="#rendez-vous">Contactez-moi</a>.</p>
+  </section>
+
+  <section class="rdv" id="rendez-vous">
+    <h2>Prendre rendez-vous</h2>
+    <p>Indiquez-moi le massage qui vous tente et vos disponibilités.</p>
+    <p class="actions">
+      <a class="bouton clair" href="tel:+33614820309">Appeler le 06 14 82 03 09</a>
+      <a class="bouton contour" href="sms:+33614820309">Envoyer un SMS</a>
+      <a class="bouton contour" href="mailto:lesmainsdetara@gmail.com?subject=Demande%20de%20rendez-vous">Écrire un e-mail</a>
+    </p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Me trouver</h2>
+    <div>
+      <address>Les Mains de Tara<br>1308 route du Village<br>31430 Polastron</address>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=1308+route+du+Village+31430+Polastron" target="_blank" rel="noopener">Voir l’itinéraire</a></p>
+    </div>
+    <div>
+      <p><a href="tel:+33614820309">06 14 82 03 09</a><br><a href="mailto:lesmainsdetara@gmail.com">lesmainsdetara@gmail.com</a></p>
+      <p><a href="https://www.instagram.com/lesmainsdetara/" target="_blank" rel="noopener">@lesmainsdetara sur Instagram</a></p>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <p>Massages de bien-être et de détente, sans visée médicale ni thérapeutique. En cas de grossesse ou de problème de santé, demandez l’avis de votre médecin avant de réserver.</p>
+  <p>© Les Mains de Tara</p>
+</footer>
+<div class="mobile"><a href="tel:+33614820309">Appeler</a><a href="sms:+33614820309">SMS</a></div>
 </body>
 </html>
